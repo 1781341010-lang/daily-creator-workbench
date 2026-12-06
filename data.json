@@ -1,43 +1,7 @@
 {
-  "updatedAt": 1796538948434,
+  "updatedAt": 1796587411162,
   "live": false,
   "english": [
-    {
-      "word": "Testimonial",
-      "phon": "/ˌtestɪˈməʊniəl/",
-      "tags": [
-        "信任",
-        "带货"
-      ],
-      "desc": "用户证言；真实好评。",
-      "eg": "A video testimonial builds trust.",
-      "trans": "一段视频证言能建立信任。",
-      "topic": "信任"
-    },
-    {
-      "word": "Retention",
-      "phon": "/rɪˈtenʃn/",
-      "tags": [
-        "运营",
-        "留存"
-      ],
-      "desc": "留存；用户持续回来的比例。",
-      "eg": "Retention is cheaper than acquisition.",
-      "trans": "留存比拉新更省钱。",
-      "topic": "运营"
-    },
-    {
-      "word": "Scarcity",
-      "phon": "/ˈskeəsəti/",
-      "tags": [
-        "营销",
-        "转化"
-      ],
-      "desc": "稀缺性；促单的心理杠杆。",
-      "eg": "Scarcity drives faster decisions.",
-      "trans": "稀缺感能促使更快下单。",
-      "topic": "营销"
-    },
     {
       "word": "Engagement",
       "phon": "/ɪnˈɡeɪdʒmənt/",
@@ -51,28 +15,28 @@
       "topic": "运营"
     },
     {
-      "word": "Churn",
-      "phon": "/tʃɜːn/",
+      "word": "Serendipity",
+      "phon": "/ˌserənˈdɪpəti/",
       "tags": [
-        "运营",
-        "留存"
+        "高级词汇",
+        "写作"
       ],
-      "desc": "流失；用户停止使用的比例。",
-      "eg": "Reduce churn with onboarding.",
-      "trans": "用新手引导来降低流失。",
-      "topic": "运营"
+      "desc": "意外发现珍奇事物的本领；机缘巧合。",
+      "eg": "Finding this café was pure serendipity.",
+      "trans": "发现这家咖啡馆纯属机缘巧合。",
+      "topic": "高级词汇"
     },
     {
-      "word": "Persona",
-      "phon": "/pəˈsəʊnə/",
+      "word": "Viral",
+      "phon": "/ˈvaɪrəl/",
       "tags": [
-        "定位",
-        "人设"
+        "传播",
+        "短视频"
       ],
-      "desc": "人物画像；目标用户原型。",
-      "eg": "Build a clear persona first.",
-      "trans": "先建立一个清晰的人物画像。",
-      "topic": "定位"
+      "desc": "病毒式传播；自发扩散。",
+      "eg": "Make it shareable to go viral.",
+      "trans": "让它值得分享，才能病毒式传播。",
+      "topic": "传播"
     },
     {
       "word": "Cutting-edge",
@@ -87,16 +51,16 @@
       "topic": "科技"
     },
     {
-      "word": "Leverage",
-      "phon": "/ˈliːvərɪdʒ/",
+      "word": "Testimonial",
+      "phon": "/ˌtestɪˈməʊniəl/",
       "tags": [
-        "商业",
-        "高频"
+        "信任",
+        "带货"
       ],
-      "desc": "杠杆；充分利用资源或关系。",
-      "eg": "We can leverage our network to grow faster.",
-      "trans": "我们可以借助人脉网络更快成长。",
-      "topic": "商业"
+      "desc": "用户证言；真实好评。",
+      "eg": "A video testimonial builds trust.",
+      "trans": "一段视频证言能建立信任。",
+      "topic": "信任"
     },
     {
       "word": "Hook",
@@ -111,16 +75,52 @@
       "topic": "短视频"
     },
     {
-      "word": "Funnel",
-      "phon": "/ˈfʌnl/",
+      "word": "Pain point",
+      "phon": "/peɪn pɔɪnt/",
       "tags": [
-        "增长",
+        "营销",
+        "用户"
+      ],
+      "desc": "痛点；用户真实的困扰。",
+      "eg": "Solve the user's pain point first.",
+      "trans": "先解决用户真正的痛点。",
+      "topic": "营销"
+    },
+    {
+      "word": "Scarcity",
+      "phon": "/ˈskeəsəti/",
+      "tags": [
+        "营销",
         "转化"
       ],
-      "desc": "漏斗；从曝光到成交的路径。",
-      "eg": "Optimize each step of the funnel.",
-      "trans": "优化漏斗的每一步。",
-      "topic": "增长"
+      "desc": "稀缺性；促单的心理杠杆。",
+      "eg": "Scarcity drives faster decisions.",
+      "trans": "稀缺感能促使更快下单。",
+      "topic": "营销"
+    },
+    {
+      "word": "Persona",
+      "phon": "/pəˈsəʊnə/",
+      "tags": [
+        "定位",
+        "人设"
+      ],
+      "desc": "人物画像；目标用户原型。",
+      "eg": "Build a clear persona first.",
+      "trans": "先建立一个清晰的人物画像。",
+      "topic": "定位"
+    },
+    {
+      "word": "Call to action",
+      "phon": "/kɔːl tə ˈækʃn/",
+      "tags": [
+        "带货",
+        "文案"
+      ],
+      "desc": "行动号召；引导用户下单/关注。",
+      "eg": "End with a strong CTA.",
+      "trans": "以一句有力的行动号召收尾。",
+      "topic": "带货"
     }
   ],
   "news": [
@@ -160,80 +160,10 @@
         "name": "电脑线材",
         "sales": [
           {
-            "name": "雷电4数据线",
+            "name": "编织快充数据线",
             "plat": "1688",
-            "sales": 535089,
-            "angle": "打「高速传输」痛点，演示40Gbps传大文件，强调不掉速。",
-            "tags": [
-              "电脑线材",
-              "网络"
-            ]
-          },
-          {
-            "name": "编织Type-C线 240W",
-            "plat": "1688",
-            "sales": 514817,
-            "angle": "打「大功率设备充电」场景，演示笔记本满速充，强调耐弯折。",
-            "tags": [
-              "电脑线材",
-              "网络"
-            ]
-          },
-          {
-            "name": "HDMI高清线 2.1 8K",
-            "plat": "1688",
-            "sales": 508347,
-            "angle": "做「高清不模糊」对比，强调2.1版支持8K120Hz。",
-            "tags": [
-              "电脑线材",
-              "网络"
-            ]
-          },
-          {
-            "name": "磁吸充电线",
-            "plat": "1688",
-            "sales": 502382,
-            "angle": "打「盲插充电」痛点，演示一碰即吸，强调不分正反。",
-            "tags": [
-              "电脑线材",
-              "网络"
-            ]
-          },
-          {
-            "name": "Type-C转Lightning线",
-            "plat": "1688",
-            "sales": 464231,
-            "angle": "做「苹果用户」场景，演示快充+数据传输，强调MFi稳定。",
-            "tags": [
-              "电脑线材",
-              "网络"
-            ]
-          },
-          {
-            "name": "多合一数据线",
-            "plat": "1688",
-            "sales": 355258,
-            "angle": "做「一根走天下」场景，演示多接头适配，强调出差必备。",
-            "tags": [
-              "电脑线材",
-              "网络"
-            ]
-          },
-          {
-            "name": "千兆网线 CAT6 成品线",
-            "plat": "1688",
-            "sales": 207267,
-            "angle": "做「网速拉满」布置，强调六类线稳定低延迟，适合游戏/直播。",
-            "tags": [
-              "电脑线材",
-              "网络"
-            ]
-          },
-          {
-            "name": "显示器连接线 DP线",
-            "plat": "1688",
-            "sales": 164049,
-            "angle": "做「高刷显示器」布置，演示2K/4K高刷，强调画面顺滑。",
+            "sales": 574166,
+            "angle": "打「耐拉不破」痛点，演示暴力弯折不坏，强调两年质保。",
             "tags": [
               "电脑线材",
               "网络"
@@ -242,7 +172,7 @@
           {
             "name": "Type-C数据线 100W快充",
             "plat": "1688",
-            "sales": 54404,
+            "sales": 569322,
             "angle": "打「一根线充电脑+手机」痛点，演示100W快充，强调编织耐拉。",
             "tags": [
               "电脑线材",
@@ -250,10 +180,80 @@
             ]
           },
           {
-            "name": "编织快充数据线",
+            "name": "显示器连接线 DP线",
             "plat": "1688",
-            "sales": 27332,
-            "angle": "打「耐拉不破」痛点，演示暴力弯折不坏，强调两年质保。",
+            "sales": 496514,
+            "angle": "做「高刷显示器」布置，演示2K/4K高刷，强调画面顺滑。",
+            "tags": [
+              "电脑线材",
+              "网络"
+            ]
+          },
+          {
+            "name": "Type-C转Lightning线",
+            "plat": "1688",
+            "sales": 496462,
+            "angle": "做「苹果用户」场景，演示快充+数据传输，强调MFi稳定。",
+            "tags": [
+              "电脑线材",
+              "网络"
+            ]
+          },
+          {
+            "name": "千兆网线 CAT6 成品线",
+            "plat": "1688",
+            "sales": 462977,
+            "angle": "做「网速拉满」布置，强调六类线稳定低延迟，适合游戏/直播。",
+            "tags": [
+              "电脑线材",
+              "网络"
+            ]
+          },
+          {
+            "name": "编织Type-C线 240W",
+            "plat": "1688",
+            "sales": 400952,
+            "angle": "打「大功率设备充电」场景，演示笔记本满速充，强调耐弯折。",
+            "tags": [
+              "电脑线材",
+              "网络"
+            ]
+          },
+          {
+            "name": "磁吸充电线",
+            "plat": "1688",
+            "sales": 372674,
+            "angle": "打「盲插充电」痛点，演示一碰即吸，强调不分正反。",
+            "tags": [
+              "电脑线材",
+              "网络"
+            ]
+          },
+          {
+            "name": "多合一数据线",
+            "plat": "1688",
+            "sales": 370993,
+            "angle": "做「一根走天下」场景，演示多接头适配，强调出差必备。",
+            "tags": [
+              "电脑线材",
+              "网络"
+            ]
+          },
+          {
+            "name": "HDMI高清线 2.1 8K",
+            "plat": "1688",
+            "sales": 254655,
+            "angle": "做「高清不模糊」对比，强调2.1版支持8K120Hz。",
+            "tags": [
+              "电脑线材",
+              "网络"
+            ]
+          },
+          {
+            "name": "雷电4数据线",
+            "plat": "1688",
+            "sales": 103491,
+            "angle": "打「高速传输」痛点，演示40Gbps传大文件，强调不掉速。",
             "tags": [
               "电脑线材",
               "网络"
@@ -262,11 +262,33 @@
         ],
         "new": [
           {
-            "name": "HDMI高清线 2.1 8K·2026新款",
+            "name": "磁吸充电线·2026新款",
             "plat": "1688",
-            "listedDays": 6,
-            "listedAt": "6天前",
-            "angle": "做「高清不模糊」对比，强调2.1版支持8K120Hz。",
+            "listedDays": 0,
+            "listedAt": "今天",
+            "angle": "打「盲插充电」痛点，演示一碰即吸，强调不分正反。",
+            "tags": [
+              "电脑线材",
+              "网络"
+            ]
+          },
+          {
+            "name": "雷电4数据线·2026新款",
+            "plat": "1688",
+            "listedDays": 3,
+            "listedAt": "3天前",
+            "angle": "打「高速传输」痛点，演示40Gbps传大文件，强调不掉速。",
+            "tags": [
+              "电脑线材",
+              "网络"
+            ]
+          },
+          {
+            "name": "编织Type-C线 240W·2026新款",
+            "plat": "1688",
+            "listedDays": 11,
+            "listedAt": "11天前",
+            "angle": "打「大功率设备充电」场景，演示笔记本满速充，强调耐弯折。",
             "tags": [
               "电脑线材",
               "网络"
@@ -275,31 +297,9 @@
           {
             "name": "多合一数据线·2026新款",
             "plat": "1688",
-            "listedDays": 8,
-            "listedAt": "8天前",
+            "listedDays": 13,
+            "listedAt": "13天前",
             "angle": "做「一根走天下」场景，演示多接头适配，强调出差必备。",
-            "tags": [
-              "电脑线材",
-              "网络"
-            ]
-          },
-          {
-            "name": "千兆网线 CAT6 成品线·2026新款",
-            "plat": "1688",
-            "listedDays": 9,
-            "listedAt": "9天前",
-            "angle": "做「网速拉满」布置，强调六类线稳定低延迟，适合游戏/直播。",
-            "tags": [
-              "电脑线材",
-              "网络"
-            ]
-          },
-          {
-            "name": "Type-C转Lightning线·2026新款",
-            "plat": "1688",
-            "listedDays": 11,
-            "listedAt": "11天前",
-            "angle": "做「苹果用户」场景，演示快充+数据传输，强调MFi稳定。",
             "tags": [
               "电脑线材",
               "网络"
@@ -317,44 +317,11 @@
             ]
           },
           {
-            "name": "雷电4数据线·2026新款",
+            "name": "Type-C转Lightning线·2026新款",
             "plat": "1688",
-            "listedDays": 17,
-            "listedAt": "17天前",
-            "angle": "打「高速传输」痛点，演示40Gbps传大文件，强调不掉速。",
-            "tags": [
-              "电脑线材",
-              "网络"
-            ]
-          },
-          {
-            "name": "编织快充数据线·2026新款",
-            "plat": "1688",
-            "listedDays": 19,
-            "listedAt": "19天前",
-            "angle": "打「耐拉不破」痛点，演示暴力弯折不坏，强调两年质保。",
-            "tags": [
-              "电脑线材",
-              "网络"
-            ]
-          },
-          {
-            "name": "编织Type-C线 240W·2026新款",
-            "plat": "1688",
-            "listedDays": 24,
-            "listedAt": "24天前",
-            "angle": "打「大功率设备充电」场景，演示笔记本满速充，强调耐弯折。",
-            "tags": [
-              "电脑线材",
-              "网络"
-            ]
-          },
-          {
-            "name": "磁吸充电线·2026新款",
-            "plat": "1688",
-            "listedDays": 24,
-            "listedAt": "24天前",
-            "angle": "打「盲插充电」痛点，演示一碰即吸，强调不分正反。",
+            "listedDays": 15,
+            "listedAt": "15天前",
+            "angle": "做「苹果用户」场景，演示快充+数据传输，强调MFi稳定。",
             "tags": [
               "电脑线材",
               "网络"
@@ -363,9 +330,42 @@
           {
             "name": "Type-C数据线 100W快充·2026新款",
             "plat": "1688",
-            "listedDays": 25,
-            "listedAt": "25天前",
+            "listedDays": 18,
+            "listedAt": "18天前",
             "angle": "打「一根线充电脑+手机」痛点，演示100W快充，强调编织耐拉。",
+            "tags": [
+              "电脑线材",
+              "网络"
+            ]
+          },
+          {
+            "name": "HDMI高清线 2.1 8K·2026新款",
+            "plat": "1688",
+            "listedDays": 20,
+            "listedAt": "20天前",
+            "angle": "做「高清不模糊」对比，强调2.1版支持8K120Hz。",
+            "tags": [
+              "电脑线材",
+              "网络"
+            ]
+          },
+          {
+            "name": "千兆网线 CAT6 成品线·2026新款",
+            "plat": "1688",
+            "listedDays": 21,
+            "listedAt": "21天前",
+            "angle": "做「网速拉满」布置，强调六类线稳定低延迟，适合游戏/直播。",
+            "tags": [
+              "电脑线材",
+              "网络"
+            ]
+          },
+          {
+            "name": "编织快充数据线·2026新款",
+            "plat": "1688",
+            "listedDays": 21,
+            "listedAt": "21天前",
+            "angle": "打「耐拉不破」痛点，演示暴力弯折不坏，强调两年质保。",
             "tags": [
               "电脑线材",
               "网络"
@@ -382,40 +382,20 @@
         "name": "电脑线材",
         "sales": [
           {
+            "name": "Magnetic Charging Cable",
+            "plat": "阿里国际站",
+            "sales": 496448,
+            "angle": "Blind-plug charge pain, magnetic snap, no orientation.",
+            "tags": [
+              "Cable",
+              "Network"
+            ]
+          },
+          {
             "name": "DisplayPort Cable",
             "plat": "阿里国际站",
-            "sales": 584371,
+            "sales": 470405,
             "angle": "High-refresh monitor setup, 2K/4K high Hz, smooth.",
-            "tags": [
-              "Cable",
-              "Network"
-            ]
-          },
-          {
-            "name": "Cat6 Ethernet Cable",
-            "plat": "阿里国际站",
-            "sales": 529976,
-            "angle": "Full-speed network setup, Cat6 stable low latency for gaming.",
-            "tags": [
-              "Cable",
-              "Network"
-            ]
-          },
-          {
-            "name": "Braided Fast Charge Cable",
-            "plat": "阿里国际站",
-            "sales": 472568,
-            "angle": "Tug-proof pain, violent bend no break, 2-year warranty.",
-            "tags": [
-              "Cable",
-              "Network"
-            ]
-          },
-          {
-            "name": "Type C Cable 100W Fast Charge",
-            "plat": "阿里国际站",
-            "sales": 464818,
-            "angle": "One cable charges laptop+phone, 100W demo, braided.",
             "tags": [
               "Cable",
               "Network"
@@ -424,8 +404,18 @@
           {
             "name": "Multi-in-1 Charging Cable",
             "plat": "阿里国际站",
-            "sales": 201545,
+            "sales": 426789,
             "angle": "One cable for all, multi-head adapter, travel must-have.",
+            "tags": [
+              "Cable",
+              "Network"
+            ]
+          },
+          {
+            "name": "Type C Cable 100W Fast Charge",
+            "plat": "阿里国际站",
+            "sales": 421932,
+            "angle": "One cable charges laptop+phone, 100W demo, braided.",
             "tags": [
               "Cable",
               "Network"
@@ -434,7 +424,7 @@
           {
             "name": "Type C to Lightning Cable",
             "plat": "阿里国际站",
-            "sales": 174636,
+            "sales": 325991,
             "angle": "Apple user scene, fast charge + data, stable.",
             "tags": [
               "Cable",
@@ -442,20 +432,10 @@
             ]
           },
           {
-            "name": "Thunderbolt 4 Cable",
+            "name": "Cat6 Ethernet Cable",
             "plat": "阿里国际站",
-            "sales": 163751,
-            "angle": "High-speed transfer pain, 40Gbps big files, no drop.",
-            "tags": [
-              "Cable",
-              "Network"
-            ]
-          },
-          {
-            "name": "Magnetic Charging Cable",
-            "plat": "阿里国际站",
-            "sales": 150089,
-            "angle": "Blind-plug charge pain, magnetic snap, no orientation.",
+            "sales": 319375,
+            "angle": "Full-speed network setup, Cat6 stable low latency for gaming.",
             "tags": [
               "Cable",
               "Network"
@@ -464,8 +444,18 @@
           {
             "name": "HDMI 2.1 Cable 8K",
             "plat": "阿里国际站",
-            "sales": 100469,
+            "sales": 289285,
             "angle": "HD clear compare, 2.1 supports 8K120Hz.",
+            "tags": [
+              "Cable",
+              "Network"
+            ]
+          },
+          {
+            "name": "Braided Fast Charge Cable",
+            "plat": "阿里国际站",
+            "sales": 195565,
+            "angle": "Tug-proof pain, violent bend no break, 2-year warranty.",
             "tags": [
               "Cable",
               "Network"
@@ -474,8 +464,18 @@
           {
             "name": "Braided Type C Cable 240W",
             "plat": "阿里国际站",
-            "sales": 37700,
+            "sales": 44271,
             "angle": "High-power device charge, laptop full-speed, bend-proof.",
+            "tags": [
+              "Cable",
+              "Network"
+            ]
+          },
+          {
+            "name": "Thunderbolt 4 Cable",
+            "plat": "阿里国际站",
+            "sales": 41095,
+            "angle": "High-speed transfer pain, 40Gbps big files, no drop.",
             "tags": [
               "Cable",
               "Network"
@@ -484,33 +484,33 @@
         ],
         "new": [
           {
-            "name": "DisplayPort Cable 2026 New",
-            "plat": "阿里国际站",
-            "listedDays": 5,
-            "listedAt": "5天前",
-            "angle": "High-refresh monitor setup, 2K/4K high Hz, smooth.",
-            "tags": [
-              "Cable",
-              "Network"
-            ]
-          },
-          {
-            "name": "Multi-in-1 Charging Cable 2026 New",
-            "plat": "阿里国际站",
-            "listedDays": 5,
-            "listedAt": "5天前",
-            "angle": "One cable for all, multi-head adapter, travel must-have.",
-            "tags": [
-              "Cable",
-              "Network"
-            ]
-          },
-          {
-            "name": "Type C Cable 100W Fast Charge 2026 New",
+            "name": "Type C to Lightning Cable 2026 New",
             "plat": "阿里国际站",
             "listedDays": 6,
             "listedAt": "6天前",
-            "angle": "One cable charges laptop+phone, 100W demo, braided.",
+            "angle": "Apple user scene, fast charge + data, stable.",
+            "tags": [
+              "Cable",
+              "Network"
+            ]
+          },
+          {
+            "name": "Braided Fast Charge Cable 2026 New",
+            "plat": "阿里国际站",
+            "listedDays": 6,
+            "listedAt": "6天前",
+            "angle": "Tug-proof pain, violent bend no break, 2-year warranty.",
+            "tags": [
+              "Cable",
+              "Network"
+            ]
+          },
+          {
+            "name": "Cat6 Ethernet Cable 2026 New",
+            "plat": "阿里国际站",
+            "listedDays": 7,
+            "listedAt": "7天前",
+            "angle": "Full-speed network setup, Cat6 stable low latency for gaming.",
             "tags": [
               "Cable",
               "Network"
@@ -528,43 +528,10 @@
             ]
           },
           {
-            "name": "Braided Fast Charge Cable 2026 New",
-            "plat": "阿里国际站",
-            "listedDays": 12,
-            "listedAt": "12天前",
-            "angle": "Tug-proof pain, violent bend no break, 2-year warranty.",
-            "tags": [
-              "Cable",
-              "Network"
-            ]
-          },
-          {
-            "name": "Cat6 Ethernet Cable 2026 New",
-            "plat": "阿里国际站",
-            "listedDays": 14,
-            "listedAt": "14天前",
-            "angle": "Full-speed network setup, Cat6 stable low latency for gaming.",
-            "tags": [
-              "Cable",
-              "Network"
-            ]
-          },
-          {
-            "name": "Type C to Lightning Cable 2026 New",
-            "plat": "阿里国际站",
-            "listedDays": 16,
-            "listedAt": "16天前",
-            "angle": "Apple user scene, fast charge + data, stable.",
-            "tags": [
-              "Cable",
-              "Network"
-            ]
-          },
-          {
             "name": "HDMI 2.1 Cable 8K 2026 New",
             "plat": "阿里国际站",
-            "listedDays": 18,
-            "listedAt": "18天前",
+            "listedDays": 7,
+            "listedAt": "7天前",
             "angle": "HD clear compare, 2.1 supports 8K120Hz.",
             "tags": [
               "Cable",
@@ -572,11 +539,11 @@
             ]
           },
           {
-            "name": "Thunderbolt 4 Cable 2026 New",
+            "name": "DisplayPort Cable 2026 New",
             "plat": "阿里国际站",
-            "listedDays": 19,
-            "listedAt": "19天前",
-            "angle": "High-speed transfer pain, 40Gbps big files, no drop.",
+            "listedDays": 8,
+            "listedAt": "8天前",
+            "angle": "High-refresh monitor setup, 2K/4K high Hz, smooth.",
             "tags": [
               "Cable",
               "Network"
@@ -585,9 +552,42 @@
           {
             "name": "Magnetic Charging Cable 2026 New",
             "plat": "阿里国际站",
-            "listedDays": 20,
-            "listedAt": "20天前",
+            "listedDays": 12,
+            "listedAt": "12天前",
             "angle": "Blind-plug charge pain, magnetic snap, no orientation.",
+            "tags": [
+              "Cable",
+              "Network"
+            ]
+          },
+          {
+            "name": "Thunderbolt 4 Cable 2026 New",
+            "plat": "阿里国际站",
+            "listedDays": 18,
+            "listedAt": "18天前",
+            "angle": "High-speed transfer pain, 40Gbps big files, no drop.",
+            "tags": [
+              "Cable",
+              "Network"
+            ]
+          },
+          {
+            "name": "Multi-in-1 Charging Cable 2026 New",
+            "plat": "阿里国际站",
+            "listedDays": 18,
+            "listedAt": "18天前",
+            "angle": "One cable for all, multi-head adapter, travel must-have.",
+            "tags": [
+              "Cable",
+              "Network"
+            ]
+          },
+          {
+            "name": "Type C Cable 100W Fast Charge 2026 New",
+            "plat": "阿里国际站",
+            "listedDays": 21,
+            "listedAt": "21天前",
+            "angle": "One cable charges laptop+phone, 100W demo, braided.",
             "tags": [
               "Cable",
               "Network"
@@ -599,260 +599,260 @@
   },
   "funds": [
     {
-      "name": "诺安成长混合",
-      "code": "320007",
-      "inflow": 12.9,
-      "change": 0.57
+      "name": "华夏成长混合",
+      "code": "000001",
+      "inflow": 12.7,
+      "change": -1.48
     },
     {
       "name": "易方达消费行业股票",
       "code": "110022",
-      "inflow": 12.0,
-      "change": -1.33
-    },
-    {
-      "name": "兴全合宜混合(LOF)",
-      "code": "163417",
-      "inflow": 11.5,
-      "change": 1.92
-    },
-    {
-      "name": "中欧医疗健康混合A",
-      "code": "003095",
-      "inflow": 10.5,
-      "change": 1.35
-    },
-    {
-      "name": "华夏成长混合",
-      "code": "000001",
-      "inflow": 9.2,
-      "change": 0.31
-    },
-    {
-      "name": "景顺长城新兴成长混合",
-      "code": "260108",
-      "inflow": 8.3,
-      "change": 0.62
+      "inflow": 11.4,
+      "change": -1.48
     },
     {
       "name": "招商中证白酒指数(LOF)",
       "code": "161725",
-      "inflow": 4.3,
-      "change": -0.22
+      "inflow": 11.3,
+      "change": 0.17
     },
     {
-      "name": "睿远成长价值混合A",
-      "code": "007119",
-      "inflow": 3.5,
-      "change": 0.4
-    },
-    {
-      "name": "富国天惠成长混合(LOF)",
-      "code": "161005",
-      "inflow": 3.2,
-      "change": 2.42
+      "name": "诺安成长混合",
+      "code": "320007",
+      "inflow": 10.4,
+      "change": 0.75
     },
     {
       "name": "易方达蓝筹精选混合",
       "code": "005827",
-      "inflow": 2.5,
-      "change": 1.98
+      "inflow": 10.1,
+      "change": 2.19
+    },
+    {
+      "name": "富国天惠成长混合(LOF)",
+      "code": "161005",
+      "inflow": 9.9,
+      "change": -1.34
+    },
+    {
+      "name": "兴全合宜混合(LOF)",
+      "code": "163417",
+      "inflow": 7.2,
+      "change": -1.26
+    },
+    {
+      "name": "睿远成长价值混合A",
+      "code": "007119",
+      "inflow": 5.9,
+      "change": 1.78
+    },
+    {
+      "name": "中欧医疗健康混合A",
+      "code": "003095",
+      "inflow": 5.3,
+      "change": 2.29
+    },
+    {
+      "name": "景顺长城新兴成长混合",
+      "code": "260108",
+      "inflow": 3.4,
+      "change": 2.52
     }
   ],
   "stocks": [
     {
-      "name": "北方华创",
-      "code": "002371",
-      "inflow": 12.8,
-      "change": 0.01,
-      "price": 886.39
-    },
-    {
-      "name": "立讯精密",
-      "code": "002475",
-      "inflow": 12.5,
-      "change": -1.49,
-      "price": 152.49
-    },
-    {
       "name": "科大讯飞",
       "code": "002230",
-      "inflow": 12.5,
-      "change": -0.72,
-      "price": 145.42
-    },
-    {
-      "name": "隆基绿能",
-      "code": "601012",
-      "inflow": 11.4,
-      "change": 1.3,
-      "price": 527.55
-    },
-    {
-      "name": "中国中免",
-      "code": "601888",
-      "inflow": 9.4,
-      "change": -0.85,
-      "price": 1208.03
-    },
-    {
-      "name": "宁德时代",
-      "code": "300750",
-      "inflow": 9.2,
-      "change": -0.47,
-      "price": 1349.83
-    },
-    {
-      "name": "贵州茅台",
-      "code": "600519",
-      "inflow": 9.1,
-      "change": 1.57,
-      "price": 434.76
-    },
-    {
-      "name": "招商银行",
-      "code": "600036",
-      "inflow": 8.3,
-      "change": 2.77,
-      "price": 604.54
-    },
-    {
-      "name": "中芯国际",
-      "code": "688981",
-      "inflow": 6.4,
-      "change": 2.35,
-      "price": 256.87
+      "inflow": 10.9,
+      "change": 2.57,
+      "price": 1516.06
     },
     {
       "name": "比亚迪",
       "code": "002594",
+      "inflow": 9.7,
+      "change": 0.88,
+      "price": 574.69
+    },
+    {
+      "name": "中芯国际",
+      "code": "688981",
+      "inflow": 9.1,
+      "change": -1.2,
+      "price": 543.76
+    },
+    {
+      "name": "贵州茅台",
+      "code": "600519",
+      "inflow": 7.2,
+      "change": 0.44,
+      "price": 629.74
+    },
+    {
+      "name": "中国中免",
+      "code": "601888",
+      "inflow": 6.6,
+      "change": 2.04,
+      "price": 148.66
+    },
+    {
+      "name": "宁德时代",
+      "code": "300750",
+      "inflow": 6.5,
+      "change": -0.94,
+      "price": 98.21
+    },
+    {
+      "name": "招商银行",
+      "code": "600036",
+      "inflow": 6.3,
+      "change": -0.92,
+      "price": 714.19
+    },
+    {
+      "name": "立讯精密",
+      "code": "002475",
       "inflow": 5.3,
-      "change": 0.77,
-      "price": 613.39
+      "change": 0.87,
+      "price": 1521.59
+    },
+    {
+      "name": "北方华创",
+      "code": "002371",
+      "inflow": 3.2,
+      "change": 1.04,
+      "price": 67.7
+    },
+    {
+      "name": "隆基绿能",
+      "code": "601012",
+      "inflow": 2.7,
+      "change": 2.36,
+      "price": 1500.77
     }
   ],
   "etfs": [
     {
       "name": "沪深300ETF",
       "code": "510300",
-      "inflow": 12.9,
-      "change": -0.93
-    },
-    {
-      "name": "新能源车ETF",
-      "code": "515030",
-      "inflow": 12.4,
-      "change": 1.53
+      "inflow": 12.5,
+      "change": 1.2
     },
     {
       "name": "纳指ETF",
       "code": "513100",
-      "inflow": 10.1,
-      "change": 1.21
-    },
-    {
-      "name": "中证500ETF",
-      "code": "510500",
-      "inflow": 9.7,
-      "change": 2.88
-    },
-    {
-      "name": "券商ETF",
-      "code": "512000",
-      "inflow": 9.4,
-      "change": 0.51
-    },
-    {
-      "name": "创业板ETF",
-      "code": "159915",
-      "inflow": 8.5,
-      "change": 2.21
-    },
-    {
-      "name": "军工ETF",
-      "code": "512660",
-      "inflow": 8.0,
-      "change": 0.8
-    },
-    {
-      "name": "黄金ETF",
-      "code": "518880",
-      "inflow": 5.5,
-      "change": 1.4
+      "inflow": 11.8,
+      "change": 0.29
     },
     {
       "name": "半导体ETF",
       "code": "512760",
-      "inflow": 4.8,
-      "change": 0.82
+      "inflow": 11.0,
+      "change": -1.38
+    },
+    {
+      "name": "中证500ETF",
+      "code": "510500",
+      "inflow": 10.3,
+      "change": -0.38
+    },
+    {
+      "name": "黄金ETF",
+      "code": "518880",
+      "inflow": 8.7,
+      "change": -0.4
+    },
+    {
+      "name": "军工ETF",
+      "code": "512660",
+      "inflow": 8.3,
+      "change": 2.17
     },
     {
       "name": "科创50ETF",
       "code": "588000",
-      "inflow": 4.1,
-      "change": -0.03
+      "inflow": 7.7,
+      "change": 1.23
+    },
+    {
+      "name": "创业板ETF",
+      "code": "159915",
+      "inflow": 4.8,
+      "change": -0.22
+    },
+    {
+      "name": "券商ETF",
+      "code": "512000",
+      "inflow": 4.3,
+      "change": 0.72
+    },
+    {
+      "name": "新能源车ETF",
+      "code": "515030",
+      "inflow": 3.0,
+      "change": 0.49
     }
   ],
   "sectors": [
     {
       "name": "半导体",
       "code": "",
-      "inflow": 14.0,
-      "change": 1.36
+      "inflow": 7.9,
+      "change": 0.57
     },
     {
       "name": "新能源",
       "code": "",
-      "inflow": 7.7,
-      "change": 2.57
+      "inflow": 7.5,
+      "change": 2.67
     },
     {
       "name": "白酒",
       "code": "",
-      "inflow": 5.3,
-      "change": -1.27
+      "inflow": 17.7,
+      "change": 1.25
     },
     {
       "name": "医药",
       "code": "",
-      "inflow": 14.1,
-      "change": 0.73
+      "inflow": 8.9,
+      "change": 0.89
     },
     {
       "name": "军工",
       "code": "",
-      "inflow": 12.4,
-      "change": 2.76
+      "inflow": 8.1,
+      "change": -0.47
     },
     {
       "name": "证券",
       "code": "",
-      "inflow": 14.2,
-      "change": 2.6
+      "inflow": 13.1,
+      "change": -0.53
     },
     {
       "name": "光伏",
       "code": "",
-      "inflow": 19.0,
-      "change": 1.37
+      "inflow": 4.8,
+      "change": 1.56
     },
     {
       "name": "消费电子",
       "code": "",
-      "inflow": 17.6,
-      "change": -0.74
+      "inflow": 17.4,
+      "change": 2.17
     },
     {
       "name": "人工智能",
       "code": "",
-      "inflow": 7.1,
-      "change": -1.28
+      "inflow": 16.6,
+      "change": 3.02
     },
     {
       "name": "储能",
       "code": "",
-      "inflow": 18.0,
-      "change": 1.71
+      "inflow": 15.8,
+      "change": 2.81
     }
   ],
   "buffett": {
